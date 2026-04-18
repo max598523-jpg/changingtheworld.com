@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gang Violence Prevention</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: white;
+      padding: 60px 20px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    h1 { font-size: 2.5rem; }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #e9ecef;
+      font-size: 0.9rem;
+    }
+    .button {
+      display: inline-block;
+      padding: 12px 20px;
+      margin-top: 20px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Preventing Gang Violence Starts With Community</h1>
+  <p>Gang violence affects families, schools, and neighborhoods. Through education, outreach, and community action, we can create safer environments and provide opportunities for youth to thrive.</p>
+  <a href="#help" class="button">Get Involved</a>
+</header>
+
+<section>
+  <h2>Understanding Gang Violence</h2>
+  <p>
+    Gang violence is often connected to poverty, lack of opportunity, family instability,
+    exposure to crime, and limited access to education or employment. Many young people
+    join gangs seeking belonging, protection, identity, or financial support.
+  </p>
+  <p>
+    Instead of focusing only on punishment, effective prevention addresses root causes
+    by strengthening families, schools, and communities.
+  </p>
+</section>
+
+<section>
+  <h2>Warning Signs of Gang Involvement</h2>
+  <ul>
+    <li>Sudden drop in grades or school attendance</li>
+    <li>New friends involved in criminal activity</li>
+    <li>Unexplained money or expensive items</li>
+    <li>Wearing specific colors or symbols linked to gangs</li>
+    <li>Increased secrecy or aggressive behavior</li>
+  </ul>
+  <p>Early intervention from parents, teachers, and mentors can reduce long-term involvement.</p>
+</section>
+
+<section>
+  <h2>Impact on Communities</h2>
+  <p>
+    Gang violence increases crime rates, creates fear, harms local businesses,
+    disrupts education, and causes emotional trauma for families. Children exposed
+    to violence may experience anxiety, depression, and difficulty focusing in school.
+  </p>
+  <p>
+    Research shows that community-based prevention programs significantly reduce
+    violence when communities work together.
+  </p>
+</section>
+
+<section id="help">
+  <h2>How You Can Help Prevent Gang Violence</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Support Youth Programs</h3>
+      <p>Volunteer with after-school programs, sports leagues, or mentoring organizations.</p>
+    </div>
+    <div class="card">
+      <h3>Promote Education</h3>
+      <p>Encourage tutoring, career readiness programs, and job training opportunities.</p>
+    </div>
+    <div class="card">
+      <h3>Create Safe Spaces</h3>
+      <p>Advocate for community centers, parks, and safe recreational areas.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Community Violence Prevention Initiative
+</footer>
+
+</body>
+</html>
